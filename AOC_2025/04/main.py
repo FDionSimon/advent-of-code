@@ -58,6 +58,7 @@ def make_array_from_list(input_list):
 def parse_file(input_file):
     with open(input_file, 'r') as file:
         input_list = file.read().split('\n')
+        input_list = input_list[:-1]
         file.close()
     return input_list
 
